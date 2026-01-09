@@ -6,6 +6,14 @@ HR February 2025
 This script is used to rename the subject and session labels in Flywheel for the pmc_exvivo project.
 The script will look for new sessions in the project and rename them according to the rules specified above.
 The script will output a csv file with the new subject and session labels to run the remaining curation steps.	
+******************************************************************
+Environment setup:
+module unload python
+module load miniconda/3-25
+eval "$(/appl/miniconda3-25/bin/conda shell.bash hook)"
+conda activate /project/ftdc_volumetric/pmc_exvivo/envs/fwheudicondv
+export PYTHONNOUSERSITE=1
+******************************************************************
 """
 import pandas as pd
 import datetime
