@@ -1,7 +1,10 @@
 #!/bin/bash
 
-eval "$(conda shell.bash hook)"
-conda activate dcm2bids
+
+module unload python
+module load miniconda/3-25
+eval "$(/appl/miniconda3-25/bin/conda shell.bash hook)"
+conda activate /home/hradhakr/software/pkg/miniconda3/envs/dcm2bids
 
 subj=$1
 sess=$2
@@ -13,8 +16,8 @@ config=/project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/a_gre
 
 /project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/dcm2bids_helper_a_gre.sh $subj $sess
 
-# Run dcm2niix:
-dcm2bids -d ${input_dir} -c ${config} -o ${output_dir} -p $subj -s $sess --auto_extract_entities
+# Run dcm2bids:
+dcm2bids -d ${input_dir} -c ${config} -o ${output_dir} -p $subj -s $sess --auto_extract_entities --skip_dcm2niix
 
 # Make the split BIDS directory:
 /project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/split_bids_a_gre.sh $subj $sess
@@ -24,9 +27,9 @@ if [ -z "$(find /project/ftdc_volumetric/pmc_exvivo/a_gre/bids_split/sub-${subj}
 fi
 
 # Make symlink to the reoriented T2w directory:
-for FILE in /project/ftdc_volumetric/pmc_exvivo/a_gre/bids_split/sub-${subj}/ses-${sess}/anat/*; do
-    ln -s "$FILE" /project/ftdc_pipeline/pmc_exvivo/oriented/bids/sub-${subj}/ses-${sess}/anat/
-done
+# for FILE in /project/ftdc_volumetric/pmc_exvivo/a_gre/bids_split/sub-${subj}/ses-${sess}/anat/*; do
+#     ln -s "$FILE" /project/ftdc_pipeline/pmc_exvivo/oriented/bids/sub-${subj}/ses-${sess}/anat/
+# done
 
 /project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/check_split_dir.sh $subj $sess
 

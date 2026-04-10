@@ -27,7 +27,7 @@ export APPTAINER_CACHEDIR=/project/ftdc_volumetric/pmc_exvivo/a_gre/scratch
 
 
 for run in 01 02; do
-for channel in A B COMB; do
+for channel in COMB A B; do
 for part in mag phase; do
 
 

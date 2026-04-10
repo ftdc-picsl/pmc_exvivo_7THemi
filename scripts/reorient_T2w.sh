@@ -17,5 +17,5 @@ output_dir=/project/ftdc_pipeline/pmc_exvivo/oriented/bids/sub-${subj}/ses-${ses
 mkdir -p $output_dir
 echo "Copying original T2w to ${output_dir}/sub-${subj}_ses-${sess}_acq-300um_rec-reorient_T2w.nii.gz"
 cp $orig_T1w ${output_dir}/sub-${subj}_ses-${sess}_acq-300um_rec-reorient_T2w.nii.gz
-echo "Reorienting ${output_dir}/sub-${subj}_ses-${sess}_acq-300um_rec-reorient_T2w.nii.gz to SRP"
+echo "Reorienting ${output_dir}/sub-${subj}_ses-${sess}_acq-300um_rec-reorient_T2w.nii.gz to $orientation"
 3drefit -orient $orientation ${output_dir}/sub-${subj}_ses-${sess}_acq-300um_rec-reorient_T2w.nii.gz

@@ -27,6 +27,6 @@ echo $cmd
 $cmd
 fi
 
-cmd="fw-heudiconv-curate --project pmc_exvivo --subject $subs --session $sess --heuristic /project/ftdc_volumetric/pmc_exvivo/scripts/fwheudiconv_heuristic.py"
+cmd="fw-heudiconv-curate --project pmc_exvivo --subject $subs --session $sess --heuristic /project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/fwheudiconv_heuristic.py"
 echo $cmd
 $cmd

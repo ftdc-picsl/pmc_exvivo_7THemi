@@ -13,6 +13,7 @@ module load miniconda/3-25
 eval "$(/appl/miniconda3-25/bin/conda shell.bash hook)"
 conda activate /project/ftdc_volumetric/pmc_exvivo/envs/fwheudicondv
 export PYTHONNOUSERSITE=1
+python /project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/rename_flywheel_sessions.py
 ******************************************************************
 """
 import pandas as pd

@@ -22,11 +22,11 @@ def create_key(template, outtype=('nii.gz',), annotation_classes=None):
     return template, outtype, annotation_classes
 
 # flash images:
-flash_160 = create_key('sub-{subject}/{session}/anat/sub-{subject}_{session}_acq-160mm_echo-{item}_FLASH')
-flash_180 = create_key('sub-{subject}/{session}/anat/sub-{subject}_{session}_acq-180mm_echo-{item}_FLASH')
-flash_150 = create_key('sub-{subject}/{session}/anat/sub-{subject}_{session}_acq-150mm_echo-{item}_FLASH')
-flash_280 = create_key('sub-{subject}/{session}/anat/sub-{subject}_{session}_acq-280mm_echo-{item}_FLASH')
-flash_500 = create_key('sub-{subject}/{session}/anat/sub-{subject}_{session}_acq-500mm_echo-{item}_FLASH')
+flash_160 = create_key('sub-{subject}/{session}/anat/sub-{subject}_{session}_acq-160um_echo-{item}_FLASH')
+flash_180 = create_key('sub-{subject}/{session}/anat/sub-{subject}_{session}_acq-180um_echo-{item}_FLASH')
+flash_150 = create_key('sub-{subject}/{session}/anat/sub-{subject}_{session}_acq-150um_echo-{item}_FLASH')
+flash_280 = create_key('sub-{subject}/{session}/anat/sub-{subject}_{session}_acq-280um_echo-{item}_FLASH')
+flash_500 = create_key('sub-{subject}/{session}/anat/sub-{subject}_{session}_acq-500um_echo-{item}_FLASH')
 
 # t1w:
 t1w_400 = create_key('sub-{subject}/{session}/anat/sub-{subject}_{session}_acq-400um_T1w')
@@ -84,7 +84,7 @@ def infotodict(seqinfo):
             info[flash_160].append(id)
         elif 'flash_180um' in desc:
             info[flash_180].append(id)
-        elif 'flash_280um' in desc:
+        elif 'flash_280um' in desc and 'M' in imagetype:
             info[flash_280].append(id)
         elif 'flash_500um' in desc:
             info[flash_500].append(id)

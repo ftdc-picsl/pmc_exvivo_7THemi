@@ -17,8 +17,7 @@ export PYTHONNOUSERSITE=1
 for i in `cat ${subjlist}` ; do
   id=$(echo $i | cut -d ',' -f1)
   tp=$(echo $i | cut -d ',' -f2)
-
+  rm /project/ftdc_volumetric/pmc_exvivo/bids/sub-${id}/ses-${tp}/anat/*FLASH*
   ${scriptdir}/sdkexport_bids.py ${id} ${tp} anat pmc_exvivo /project/ftdc_volumetric/pmc_exvivo/bids
-#  ${scriptdir}/sdkexport_bids.py ${id} ${tp} anat func fmap dwi perf pet HUP6 /project/ftdc_misc/colm/wildNcrazyBids
 
 done

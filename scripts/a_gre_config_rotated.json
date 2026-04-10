@@ -1,0 +1,2350 @@
+{
+  "descriptions": [
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx160um_echo-1_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx160um_echo-1_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx160um_echo-2_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx160um_echo-2_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx160um_echo-3_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx160um_echo-3_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx160um_echo-1_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx160um_echo-1_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx160um_echo-2_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx160um_echo-2_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx160um_echo-3_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx160um_echo-3_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx160um_echo-1_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx160um_echo-1_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx160um_echo-2_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx160um_echo-2_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx160um_echo-3_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx160um_echo-3_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_160um_TR80_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-1_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-1_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-2_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-2_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-3_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-3_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-4_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-4_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-5_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-5_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-6_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-6_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-7_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-7_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-8_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-8_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-9_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-9_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-10_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-10_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-1_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-1_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-2_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-2_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-3_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-3_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-4_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-4_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-5_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-5_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-6_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-6_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-7_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-7_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-8_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-8_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-9_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-9_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-10_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-10_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-1_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-1_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-2_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-2_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-3_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-3_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-4_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-4_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-5_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-5_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-6_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-6_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-7_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-7_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-8_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-8_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-9_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-9_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-10_part-mag",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-10_part-phase",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-1_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-1_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-2_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-2_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-3_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-3_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-4_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-4_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-5_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-5_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-6_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-6_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-7_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-7_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-8_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-8_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-9_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-9_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-10_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelAx500um_echo-10_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": "1"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-1_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-1_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-2_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-2_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-3_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-3_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-4_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-4_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-5_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-5_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-6_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-6_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-7_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-7_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-8_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-8_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-9_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-9_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-10_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelBx500um_echo-10_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": "2"
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-1_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-1_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "1",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-2_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-2_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "2",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-3_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-3_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "3",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-4_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-4_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "4",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-5_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-5_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "5",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-6_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-6_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "6",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-7_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-7_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "7",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-8_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-8_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "8",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-9_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-9_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "9",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-10_part-mag_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "M",
+          "ND",
+          "MAGNITUDE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": ""
+      }
+    },
+    {
+      "datatype": "anat",
+      "suffix": "FLASH",
+      "custom_entities": "acq-channelCOMBx500um_echo-10_part-phase_desc-rotated",
+      "criteria": {
+        "SeriesDescription": "a_gre_exvivo_500um_TR80_10e_rotated",
+        "ImageType": [
+          "ORIGINAL",
+          "PRIMARY",
+          "P",
+          "ND",
+          "PHASE"
+        ],
+        "EchoNumber": "10",
+        "CoilString": ""
+      }
+    }
+  ]
+}
