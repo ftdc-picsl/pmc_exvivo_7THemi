@@ -11,6 +11,7 @@ output_dir=/project/ftdc_pipeline/pmc_exvivo/oriented/bids/sub-${subj}/ses-${ses
 mkdir -p $output_dir
 template=/project/ftdc_volumetric/pmc_exvivo/template/tpl-MNI152NLin6Asym_res-300um_desc-brain_hemi-${hemi}_T1w.nii.gz
 
+if [ ! -e ${output_dir}/sub-${subj}_ses-${sess}_acq-300um_rec-reslice_space-MNI_T2w.nii.gz ]; then
 echo "Registering T2w to hemisphere template"
 antsRegistrationSyNQuick.sh -d 3 \
     -f $template \
@@ -19,6 +20,15 @@ antsRegistrationSyNQuick.sh -d 3 \
     -t r
 
 mv ${output_dir}/sub-${subj}_ses-${sess}_acq-300um_T2w_to_MNI_ACPC_space-MNI_Warped.nii.gz ${output_dir}/sub-${subj}_ses-${sess}_acq-300um_rec-reslice_space-MNI_T2w.nii.gz
+else
+    echo "Resliced T2w image already exists for sub-${subj} ses-${sess} in ${output_dir}"
+fi
+
+
+module load ANTs/2.3.4
+mat_file="${output_dir}/sub-${subj}_ses-${sess}_acq-300um_T2w_to_MNI_ACPC_space-MNI_0GenericAffine.mat"
+output_file="${output_dir}/sub-${subj}_ses-${sess}_acq-300um_T2w_to_MNI_ACPC_space-MNI_0GenericAffine_txt.mat"
+ConvertTransformFile 3 "$mat_file" "$output_file" --hm --RAS
 
 # echo "Applying transform to reslice T2w image"
 # antsApplyTransforms -d 3 \

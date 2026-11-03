@@ -7,6 +7,10 @@ sess=$2
 bids_orig=/project/ftdc_volumetric/pmc_exvivo/bids/sub-${subj}/ses-${sess}/anat
 bids_reorient=/project/ftdc_pipeline/pmc_exvivo/oriented/bids/sub-${subj}/ses-${sess}/anat
 t2w_orig=${bids_orig}/sub-${subj}_ses-${sess}_acq-300um_T2w.nii.gz
+if [ ! -e $t2w_orig ]; then
+    echo "Original T2w image not found at ${t2w_orig}. Checking runs..."
+    t2w_orig=${bids_orig}/sub-${subj}_ses-${sess}_acq-300um_run-2_T2w.nii.gz
+fi
 t2w_reorient=${bids_reorient}/sub-${subj}_ses-${sess}_acq-300um_rec-reorient_T2w.nii.gz
 if [ ! -e ${t2w_orig} ]; then
     echo "T2w original file $t2w_orig not found for sub-${subj} sess-${sess}. Exiting."
@@ -20,7 +24,7 @@ if [ ! -e ${t2w_reorient} ]; then
 fi
 
 
-if [ ! -e ${bids_reorient}/sub-${subj}_ses-${sess}_acq*160um_*_rec-reorient_FLASH.nii.gz ]; then
+if [ ! -e ${bids_reorient}/sub-${subj}_ses-${sess}_acq*160um_*echo-2*_rec-reorient_FLASH.nii.gz ]; then
     flash_input_dir=/project/ftdc_volumetric/pmc_exvivo/a_gre/bids_split/sub-${subj}/ses-${sess}/anat/
     if [ -d ${flash_input_dir} ]; then
         run=02
@@ -80,11 +84,13 @@ if [ ! -e ${bids_reorient}/sub-${subj}_ses-${sess}_acq*160um_*_rec-reorient_FLAS
     fi
 fi
 
-# subjlist=/project/ftdc_volumetric/pmc_exvivo/lists/flash_reorient_20260203.csv
+# subjlist=/project/ftdc_volumetric/pmc_exvivo/lists/all_so_far_hemi_20260205.csv
 # mkdir -p /project/ftdc_volumetric/pmc_exvivo/logs/reorient_FLASH
 # for i in `cat ${subjlist}` ; do
-#   subj=$(echo $i | cut -d ',' -f1)
-#   sess=$(echo $i | cut -d ',' -f2)
-#   # bsub -J ${subj} -q bsc_normal -o /project/ftdc_volumetric/pmc_exvivo/logs/reorient_FLASH/sub-${sub}_ses-${ses}_%J.txt -n 1 /project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/reorient_FLASH.sh $subj $sess
-# /project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/reorient_FLASH.sh $subj $sess
+# subj=$(echo $i | cut -d ',' -f1)
+# sess=$(echo $i | cut -d ',' -f2)
+# if [ ! -e /project/ftdc_pipeline/pmc_exvivo/oriented/bids/sub-${subj}/ses-${sess}/anat/*FLASH.nii.gz ]; then
+# bsub -J ${subj} -q bsc_normal -o /project/ftdc_volumetric/pmc_exvivo/logs/reorient_FLASH/sub-${sub}_ses-${ses}_%J.txt -n 1 /project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/reorient_FLASH.sh $subj $sess
+# # /project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/reorient_FLASH.sh $subj $sess
+# fi
 # done

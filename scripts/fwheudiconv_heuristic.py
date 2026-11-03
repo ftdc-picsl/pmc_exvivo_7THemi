@@ -78,15 +78,15 @@ def infotodict(seqinfo):
         # print(echo_time)
         if s.date is not None:
             mydatetime = datetime.datetime.strptime(s.date, '%Y-%m-%dT%H:%M:%S.%f')
-        if 'flash_150um' in desc:
+        if 'flash_150um' in desc and "M" in imagetype:
             info[flash_150].append(id)
-        elif 'flash_160um' in desc:
+        elif 'flash_160um' in desc and "M" in imagetype:
             info[flash_160].append(id)
-        elif 'flash_180um' in desc:
+        elif 'flash_180um' in desc and "M" in imagetype:
             info[flash_180].append(id)
         elif 'flash_280um' in desc and 'M' in imagetype:
             info[flash_280].append(id)
-        elif 'flash_500um' in desc:
+        elif 'flash_500um' in desc and "M" in imagetype:
             info[flash_500].append(id)
 
         elif 'memp2rage_p1_0.4mm_uni' in desc and 'rms' in desc and 'ND' not in imagetype:

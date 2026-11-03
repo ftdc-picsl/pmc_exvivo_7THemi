@@ -21,14 +21,19 @@ subjlist=$1
 scriptsdir=/project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts
 
 
-# ** April 10, 2026: New step since we're now collecting 500um and *rotated FLASH scans that we should first be moving over to a sifferent Flywheel project folder to avoid confusion with our core protocol
+# # ** April 10, 2026: New step since we're now collecting 500um and *rotated FLASH scans that we should first be moving over to a sifferent Flywheel project folder to avoid confusion with our core protocol
 # 0) Move over experimental FLASH scans to pmc_exvivo_experimental on Flywheel
+echo moving experimental FLASH scans to pmc_exvivo_experimental on Flywheel...
 /project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/shell_move_experimental_acquisitions.sh $subjlist
 subjlist_basename=$(basename $subjlist)
+echo Done moving! Now copying subject list and run command to pmc_exvivo_experimental folder for running the preproc pipeline on the experimental FLASH scans...
 cp /project/ftdc_volumetric/pmc_exvivo/lists/${subjlist_basename} /project/ftdc_volumetric/pmc_exvivo_experimental/lists/${subjlist_basename}
-echo /project/ftdc_volumetric/pmc_exvivo_experimental/scripts/run_preproc_pipeline.sh /project/ftdc_volumetric/pmc_exvivo_experimental/lists/${subjlist_basename} > /project/ftdc_volumetric/pmc_exvivo_experimental/run_command.sh
+echo Running this command to start the preproc pipeline on the experimental FLASH scans:
+echo /project/ftdc_volumetric/pmc_exvivo_experimental/scripts/run_preproc_pipeline.sh /project/ftdc_volumetric/pmc_exvivo_experimental/lists/${subjlist_basename}
+/project/ftdc_volumetric/pmc_exvivo_experimental/scripts/run_preproc_pipeline.sh /project/ftdc_volumetric/pmc_exvivo_experimental/lists/${subjlist_basename} #> /project/ftdc_volumetric/pmc_exvivo_experimental/run_command.sh
+# chmod a+rwx /project/ftdc_volumetric/pmc_exvivo_experimental/run_command.sh
 
-
+echo "Now doing the core pmc_exvivo preproc pipeline on the core protocol scans."
 # 1) Export all dicoms from Flywheel to /project/ftdc_volumetric/pmc_exvivo/fw_dicoms_7THemi/sub-INDDID/ses-sessionlabel/
 echo "Starting dicom export from Flywheel..."
 ${scriptsdir}/wrap_sdkexport_dicoms.sh $subjlist
@@ -44,6 +49,10 @@ ${scriptsdir}/wrap_export_bids.sh $subjlist
 # 4) Convert a_gre FLASH dicoms to NIFTI and curate into BIDS format. Also c3d change header on FLASH image so that it matches that of the T2w image (submitted to cluster).
 echo "Starting FLASH dicom to NIFTI conversion and BIDS curation..."
 ${scriptsdir}/wrap_dcm2bids_agre.sh $subjlist
+
+# HR update 08/18/2026
+# 5) Undistort new a_gre scans
+
 
 # Have to manually figure out orientation before running reslice
 # Typically orientation code is SRP for left hemispheres and ILP for right hemispheres, but I prefer to check each one visually.
