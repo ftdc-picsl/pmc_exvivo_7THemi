@@ -17,8 +17,7 @@ fw://cfn/pmc_exvivo -- https://upenn.flywheel.io/#/projects/5c37ac6d1de80b00198a
 Eric's older manually reoriented/resliced T2w, CISS and FLASH images:
 /project/ftdc_pipeline/pmc_exvivo/oriented/bids
 
-We are now automating this process and the newer ones will live in:
-/project/ftdc_pipeline/pmc_exvivo/oriented/automated_reorient_ACPC
+We are now automating this process and the newer ones will have the space-MNI* tag
 
 ## STEPS:
 Brains are scanned and registered as described here:
