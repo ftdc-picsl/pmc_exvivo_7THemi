@@ -5,6 +5,7 @@ module unload python
 module load miniconda/3-25
 eval "$(/appl/miniconda3-25/bin/conda shell.bash hook)"
 conda activate /project/ftdc_volumetric/hup6_xa60/scripts/envs/dcm2bids
+
 module load c3d/20250523
 module load mrtrix3/3.0.1
 module load afni_openmp/20.1 

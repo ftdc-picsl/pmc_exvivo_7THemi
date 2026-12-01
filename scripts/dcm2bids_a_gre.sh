@@ -4,7 +4,7 @@
 module unload python
 module load miniconda/3-25
 eval "$(/appl/miniconda3-25/bin/conda shell.bash hook)"
-conda activate /home/hradhakr/software/pkg/miniconda3/envs/dcm2bids
+conda activate /project/ftdc_volumetric/hup6_xa60/scripts/envs/dcm2bids
 
 subj=$1
 sess=$2
@@ -14,7 +14,7 @@ input_dir=/project/ftdc_volumetric/pmc_exvivo/fw_dicoms_7THemi/${subj}/${sess}
 output_dir=/project/ftdc_volumetric/pmc_exvivo/a_gre/bids/
 config=/project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/a_gre_config.json
 
-/project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/dcm2bids_helper_a_gre.sh $subj $sess
+# /project/ftdc_volumetric/pmc_exvivo/scripts/ex_vivo_preproc/scripts/dcm2bids_helper_a_gre.sh $subj $sess
 
 # Run dcm2bids:
 dcm2bids -d ${input_dir} -c ${config} -o ${output_dir} -p $subj -s $sess --auto_extract_entities --skip_dcm2niix
